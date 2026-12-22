@@ -1,7 +1,7 @@
 {
   "schemaVersion": "pbc.process-pack/v1",
   "id": "pack-invoice-exception-triage",
-  "revision": 1,
+  "revision": 2,
   "createdAt": "2026-09-09T00:00:00.000Z",
   "mode": "standalone",
   "processes": [
@@ -30,8 +30,8 @@
         "design"
       ],
       "sourceOwnership": "local",
-      "sourceOwner": "Process owner",
-      "overlayOwner": "Process owner"
+      "sourceOwner": "Sean Galliher",
+      "overlayOwner": "Sean Galliher"
     }
   ],
   "blueprints": [
@@ -269,16 +269,16 @@
     {
       "id": "design",
       "system": "local",
-      "artifactId": "invoice-exception-triage",
-      "revision": "1",
+      "artifactId": "Invoice exception triage",
+      "revision": "2",
       "contentHash": "sha256:95eafa47bf33fc10c2585e6001ca5cfc3897d6816d0ecc66ef03d9921f3da896",
       "locator": "blueprint.json#/blueprints/0",
-      "owner": "Process owner",
+      "owner": "Sean Galliher",
       "rights": {
         "read": true,
         "reuse": true,
         "redistribute": true,
-        "basis": "Apache-2.0"
+        "basis": "CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ · https://github.com/seangalliher/process-blueprints/tree/main/vendor-invoice-exceptions"
       },
       "classification": "public",
       "freshness": {
@@ -289,6 +289,15 @@
     }
   ],
   "parameters": [],
-  "references": [],
+  "references": [
+    {
+      "id": "change-0",
+      "sourceId": "design",
+      "revision": "Updated licensing and attribution",
+      "locator": "blueprint.json",
+      "kind": "revision",
+      "authority": "reference-only"
+    }
+  ],
   "extensions": {}
 }

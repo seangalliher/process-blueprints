@@ -2,7 +2,7 @@
 
 Reusable process designs for Process Blueprint Composer. Start with a business
 problem, decide which steps need people, and review where a skill or agent
-can help. This independent community project is licensed under Apache 2.0.
+can help. See [Licensing](#licensing) for reuse terms.
 
 ## Vendor invoice exceptions
 
@@ -30,11 +30,33 @@ No connections, live data or approver identities are supplied. Tolerances
 and policies are illustrative. Validate local controls separately.
 The sample never posts invoices or sends payments.
 
+## Licensing
+
+| Files | License |
+| --- | --- |
+| blueprint.json, cowork.md, inline-agent.json, studio-review-plan.json, documentation and diagrams | [CC BY 4.0](LICENSE) |
+| Skill implementations including SKILL.md, scripts and executable workflow definitions | [MIT](LICENSE-CODE) |
+
+The inline agent and Studio review plan here describe instructions and a
+proposed design. Neither is an executable workflow. Retain MIT notices with
+code copies. Composer itself remains Apache 2.0. The [original release](https://github.com/seangalliher/process-blueprints/tree/18983b2) remains available under Apache 2.0.
+
+Suggested credit for an adaptation (replace the last sentence with your changes)
+
+> [Vendor invoice exceptions](https://github.com/seangalliher/process-blueprints/tree/main/vendor-invoice-exceptions)
+> by Sean Galliher, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Adapted the approval routing for our team.
+
 ## Contribute
 
 Export a reviewed design from **My library → Share**. Remove private text,
 credentials, customer data and environment references. Include only content
-you have permission to distribute under Apache 2.0. In a pull request, add
+you have permission to distribute under the applicable license above.
+Preserve earlier credits, declare your public name and describe your changes.
+Use a Composer build with **Attribution & history** for automatic credit.
+Alpha 5 can import this pack but drops credits on re-export. If you use
+that version, restore the credits and license notices before sharing.
+Include any required third-party notices. In a pull request, add
 a folder with blueprint.json, a fictional case, the expected outcome, and
 any human approvals. Describe your local import test. Keep all submissions
 draft-only and free of executable scripts.
