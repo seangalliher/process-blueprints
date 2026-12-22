@@ -1,0 +1,67 @@
+name: Publish blueprint library
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: blueprint-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'seangalliher/process-blueprints' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: production
+      url: https://composerblueprints.com
+    steps:
+      - name: Read latest approved library
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          path: library
+          persist-credentials: false
+      - name: Read website
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: seangalliher/composerblueprints.com
+          ref: main
+          ssh-key: ${{ secrets.WEBSITE_READ_KEY }}
+          persist-credentials: false
+          path: web
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+      - name: Validate and build a fresh library
+        working-directory: web
+        env:
+          LIBRARY_DIR: ${{ github.workspace }}/library
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          node --test library.test.mjs
+          npm run build
+          test "$(git -C ../library rev-parse HEAD)" = "$(node -p 'require("./site/catalog.json").sha')"
+      - name: Publish only static files to Azure
+        uses: Azure/static-web-apps-deploy@4d27395796ac319302594769cfe812bd207490b1 # v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          action: upload
+          app_location: web/site
+          skip_app_build: true
+          skip_api_build: true
+          production_branch: main
+      - name: Verify live catalog and every download
+        working-directory: web
+        run: |
+          for attempt in {1..12}; do
+            if node verify.mjs && node verify.mjs https://www.composerblueprints.com/; then
+              echo "Published and verified $(git -C ../library rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1

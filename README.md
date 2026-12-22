@@ -63,3 +63,22 @@ draft-only and free of executable scripts.
 
 Microsoft product names describe compatibility. This is a personal project
 and does not represent Microsoft.
+
+## Publishing to the library
+
+Merging into main automatically updates [Composer Blueprints](https://composerblueprints.com/).
+Check [publication status](https://github.com/seangalliher/process-blueprints/actions/workflows/publish.yml)
+to confirm that the live catalog and downloads match the release. Pull requests
+do not deploy. If a release fails, correct the problem on main or rerun the workflow.
+
+Use one lowercase folder per design (letters, digits and hyphens) with a public
+single-process blueprint.json exported from Composer. The site reads the name,
+summary, business area and author from the pack. Optional listing.json may
+supply a public-facing title and summary without modifying the import file.
+Only include those fields if they should override the pack.
+
+Supported companion files are inline-agent.json, studio-review-plan.json,
+cowork.md and one skill folder containing SKILL.md. Use a level-two heading
+for each Cowork prompt. Removing a collection or companion removes its download
+on the next successful release. Keep public attribution and reuse permissions
+current. Never put private information into a submission.
