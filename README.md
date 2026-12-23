@@ -35,7 +35,7 @@ The sample never posts invoices or sends payments.
 
 | Files | License |
 | --- | --- |
-| blueprint.json, cowork.md, inline-agent.json, studio-review-plan.json, documentation and diagrams | [CC BY 4.0](LICENSE) |
+| collection.json, blueprint.json, cowork.md, inline-agent.json, studio-review-plan.json, documentation and diagrams | [CC BY 4.0](LICENSE) |
 | Skill implementations including SKILL.md, scripts and executable workflow definitions | [MIT](LICENSE-CODE) |
 
 The inline agent and Studio review plan here describe instructions and a
@@ -78,7 +78,12 @@ summary, business area and author from the pack. Optional listing.json may
 supply a public-facing title and summary without modifying the import file.
 Only include those fields if they should override the pack.
 
-Supported companion files are inline-agent.json, studio-review-plan.json,
+An optional collection.json adds the seven linked invoice designs to the same
+process revision. Validate the file in Composer, keep the process and sources
+identical to blueprint.json and use invented examples only. A selection saved
+for reference is not a complete collection.
+
+Other supported companion files are inline-agent.json, studio-review-plan.json,
 cowork.md and one skill folder containing SKILL.md. Use a level-two heading
 for each Cowork prompt. Removing a collection or companion removes its download
 on the next successful release. Keep public attribution and reuse permissions
