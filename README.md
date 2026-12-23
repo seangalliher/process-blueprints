@@ -9,7 +9,7 @@ can help. See [Licensing](#licensing) for reuse terms.
 An invoice arrives for ten units. The receipt covers eight. What should the
 accounts payable team do before approving a resolution note?
 
-1. Download [blueprint.json](https://raw.githubusercontent.com/seangalliher/process-blueprints/main/vendor-invoice-exceptions/blueprint.json) using **Save as**.
+1. For Blueprint Composer Alpha 32 or newer, save the [complete collection](https://raw.githubusercontent.com/seangalliher/process-blueprints/main/vendor-invoice-exceptions/collection.json). For the process alone, download [blueprint.json](https://raw.githubusercontent.com/seangalliher/process-blueprints/main/vendor-invoice-exceptions/blueprint.json) using **Save as**.
 2. In Composer Alpha 5 or later, open **Blueprint library → Import blueprint.json**.
 3. Review the steps and agent instructions. Assign a local owner and select
    **Add to my library**. Customize the new draft in the blueprint editor.
@@ -18,13 +18,14 @@ accounts payable team do before approving a resolution note?
 
 | Resource | Use |
 | --- | --- |
+| [Invoice collection](vendor-invoice-exceptions/collection.json) | Process, company inputs, review app, workflow, agent, skill and read-only business skill with three invented cases |
 | [Process pack](vendor-invoice-exceptions/blueprint.json) | Ten steps with explicit approval and exception branches |
 | [Cowork prompts](vendor-invoice-exceptions/cowork.md) | Investigate a single case using the linked Cookbook recipe |
 | [Skill draft](vendor-invoice-exceptions/invoice-exception-triage/SKILL.md) | Review a reusable procedure before adapting it locally |
 | [Inline agent](vendor-invoice-exceptions/inline-agent.json) | Inspect instructions and structured output for the advisory step |
 | [Studio review plan](vendor-invoice-exceptions/studio-review-plan.json) | Inspect the generated review and outstanding implementation steps |
 
-Only blueprint.json goes into Composer. The Studio plan and agent are
+Import either collection.json or blueprint.json into Composer. The Studio plan and agent are
 design references. They cannot be deployed directly to Copilot Studio.
 No connections, live data or approver identities are supplied. Tolerances
 and policies are illustrative. Validate local controls separately.
