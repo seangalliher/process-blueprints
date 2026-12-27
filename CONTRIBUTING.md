@@ -40,6 +40,11 @@ Replace BASE_COMMIT with the full commit ID of the library version you
 started from. The command checks your local HEAD. Commit locally before
 checking. It ignores unsaved edits.
 
+Keep both license files in the repository. Each design can have one
+SKILL.md because downloads put it directly in the design folder. Save
+JSON as UTF-8 without a byte order mark. If you change the title or summary
+in listing.json, use nonblank text. Omit a field to use the design default.
+
 The automated review checks public process files, linked invoice cases,
 source credits, approval routes and some patterns of sensitive data. It
 cannot determine whether you have permission to publish, validate the

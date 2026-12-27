@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: seangalliher/blueprint-composer
-          ref: 577420d4cf3dc074bc8a7082ccee27c25eb12d74
+          ref: fa7767a954787f797e3bbb193519adf44244881a
           persist-credentials: false
           path: composer
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
