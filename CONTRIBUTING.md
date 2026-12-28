@@ -30,6 +30,40 @@ reversed? Explain how a reviewer should handle the uncertainty.
    for private information. Open a pull request. A maintainer reviews the
    proposed design, credits, permissions and synthetic results before merge.
 
+## Record what changed
+
+Append a section to [CHANGELOG.md](CHANGELOG.md) for each changed design
+folder. Use its exact name after the two hash marks. Describe the effect
+on users and any checks they should repeat. Include changes to prompts,
+skills and other companion files. For license changes use the heading
+`## licenses`. Leave earlier entries intact. For example,
+
+```markdown
+## early-receipt-check
+
+Receiving checks the confirmed quantity before invoice review. Confirm
+that incomplete receipts stay on hold and a reviewer can still reject.
+```
+
+Save as UTF-8 with LF line endings. Use fictional details only.
+
+## Review and recovery for maintainers
+
+Read the change history and compare the review summary with the files in
+the pull request. It lists the base and checked commits and the SHA-256
+of each changed download. Verify rights, business behavior and permission
+changes separately. Review any workflow edits before relying on their checks.
+
+If a release needs correction, locate the last working version in the
+[publication runs](https://github.com/seangalliher/process-blueprints/actions/workflows/publish.yml).
+Use the commit in the successful publication summary, which can differ
+from the triggering commit. Compare the full folder from that commit,
+including its companion files, with the new version. Recover in a fresh
+branch. Keep credits and approval routes, increment the revision for
+changed designs, append a recovery note and submit for review. Keep the
+published history intact. After approval verify both the catalog commit
+and the downloaded files against the new publication.
+
 ## Example from the Composer outcome review
 
 Choose **Prepare community contribution** and check the credits and rights.
