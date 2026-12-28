@@ -12,11 +12,28 @@ Follow [the invoice hold](https://composerblueprints.com/?explore=AG-104#model)
 to see how Receiving and Accounts Payable reconcile ten billed and eight recorded.
 The public example uses simulated data.
 
-The invoice collection below is available today. The
-[full company blueprint](https://github.com/seangalliher/blueprint-composer/issues/152)
-is planned under [AD-0109](https://github.com/seangalliher/blueprint-composer/blob/main/docs/architecture/decisions/AD-0109-summit-pumps.md).
-Its reviewed revisions will carry reusable designs and attribution.
-Company credentials, approvals, live observations and environment bindings stay local.
+### Try the company example
+
+[Download Summit Pumps v1](https://raw.githubusercontent.com/seangalliher/process-blueprints/main/company-models/summit-pumps.blueprint.json)
+and save it as JSON. In a [Blueprint Composer build with Summit example support](https://github.com/seangalliher/blueprint-composer/commit/8f2a1611e2fe02c7464d1f69421d2eb53f51ddc0),
+choose **Blueprint library → Import JSON**. You can also start the included
+example from **Help & tours → Start Summit Pumps tour**.
+
+1. Check the second slip at Receiving, then ask the analyst to repeat the match.
+2. As the AP owner, decide whether to retain the draft. Try reversing the second receipt.
+3. Find AG-104. Customize the monthly review limits and simulate an outage.
+4. Download your example and reopen it to return to that agent with your own assumptions.
+
+The file contains the hierarchy, seven linked invoice designs and a dated rehearsal.
+It opens in a temporary preview. Use fictional names. Only a separate invoice
+review can add the process to your library. There are no ERP changes, payments,
+observed results or real approvals. Older builds can use the collection below.
+
+Original file SHA-256 · `e3305a82eeb33c75562c3ebdbd08ee5364cb4bc4d86a91668ba30b984e3e6572`.
+See [verification and reuse](https://github.com/seangalliher/blueprint-composer/tree/8f2a1611e2fe02c7464d1f69421d2eb53f51ddc0/samples/company-models).
+Summit Pumps by Sean Galliher includes the unchanged invoice collection
+from [0a79c87](https://github.com/seangalliher/process-blueprints/tree/0a79c875fe91d47d520af00551411522d4c38d8c).
+Both are shared under [CC BY 4.0](LICENSE).
 
 ## Vendor invoice exceptions
 
@@ -49,7 +66,7 @@ The sample never posts invoices or sends payments.
 
 | Files | License |
 | --- | --- |
-| collection.json, blueprint.json, cowork.md, inline-agent.json, studio-review-plan.json, documentation and diagrams | [CC BY 4.0](LICENSE) |
+| Company examples in company-models, collection.json, blueprint.json, cowork.md, inline-agent.json, studio-review-plan.json, documentation and diagrams | [CC BY 4.0](LICENSE) |
 | Skill implementations including SKILL.md, scripts and executable workflow definitions | [MIT](LICENSE-CODE) |
 
 The inline agent and Studio review plan here describe instructions and a
