@@ -30,6 +30,20 @@ reversed? Explain how a reviewer should handle the uncertainty.
    for private information. Open a pull request. A maintainer reviews the
    proposed design, credits, permissions and synthetic results before merge.
 
+## Example from the Composer outcome review
+
+Choose **Prepare community contribution** and check the credits and rights.
+For the early receipt proposal, place blueprint.json and collection.json
+together in a new early-receipt-check folder. Copy the review brief into
+the pull request description and add your manual checks. Keep the brief
+outside this repository. Compare the receipt total with and without the
+second delivery, then check what happens when the AP owner says no.
+
+The company-models folder currently contains one approved sample. The check
+requires the original Summit Pumps file byte for byte. Keep tailored copies
+and files that open on a selected object private. Propose a new synthetic
+company through an issue first so the example and importer can be reviewed.
+
 ## Optional local checks
 
 With the library and [Blueprint Composer](https://github.com/seangalliher/blueprint-composer)
