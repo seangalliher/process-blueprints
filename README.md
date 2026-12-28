@@ -4,6 +4,8 @@ Reusable company and process designs for Blueprint Composer. Start with a busine
 problem, decide which steps need people, and review where a skill or agent
 can help. See [Licensing](#licensing) for reuse terms.
 
+[What changed in the library](CHANGELOG.md) · [Suggest an improvement](CONTRIBUTING.md)
+
 ## Summit Pumps reference company
 
 Summit Pumps is the fictional manufacturer used to connect this library,

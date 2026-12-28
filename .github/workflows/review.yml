@@ -1,0 +1,40 @@
+name: Check blueprint contributions
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read proposed library and base
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: library
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Read trusted public Composer importer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: seangalliher/blueprint-composer
+          ref: 2b1226a219a02c1ea643532a43223acf4087d29d
+          persist-credentials: false
+          path: composer
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Review committed files as data
+        shell: bash
+        working-directory: composer/app
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          node --import tsx server/library-review-cli.ts ../../library "${BASE:-HEAD}" | tee -a "$GITHUB_STEP_SUMMARY"
