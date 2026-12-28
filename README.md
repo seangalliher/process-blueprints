@@ -1,6 +1,6 @@
 # Process Blueprints
 
-Reusable process designs for Process Blueprint Composer. Start with a business
+Reusable company and process designs for Blueprint Composer. Start with a business
 problem, decide which steps need people, and review where a skill or agent
 can help. See [Licensing](#licensing) for reuse terms.
 
@@ -25,9 +25,11 @@ example from **Help & tours → Start Summit Pumps tour**.
 4. Download your example and reopen it to return to that agent with your own assumptions.
 
 The file contains the hierarchy, seven linked invoice designs and a dated rehearsal.
-It opens in a temporary preview. Use fictional names. Only a separate invoice
-review can add the process to your library. There are no ERP changes, payments,
-observed results or real approvals. Older builds can use the collection below.
+It opens in a temporary preview. Use fictional names. Choose **Review invoice
+collection** to save a process separately. With [company adoption support](https://github.com/seangalliher/blueprint-composer/commit/0e6738cc64dca31ee5daa7eedc9980c464a7b388),
+choose **Add to a company** to review dependencies and confirm a local copy
+in a new or existing company. There are no ERP changes, payments, observed
+results or real approvals. Older builds can use the collection below.
 
 Original file SHA-256 · `e3305a82eeb33c75562c3ebdbd08ee5364cb4bc4d86a91668ba30b984e3e6572`.
 See [verification and reuse](https://github.com/seangalliher/blueprint-composer/tree/8f2a1611e2fe02c7464d1f69421d2eb53f51ddc0/samples/company-models).
