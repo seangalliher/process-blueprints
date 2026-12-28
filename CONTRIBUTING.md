@@ -44,6 +44,20 @@ requires the original Summit Pumps file byte for byte. Keep tailored copies
 and files that open on a selected object private. Propose a new synthetic
 company through an issue first so the example and importer can be reviewed.
 
+## Share a variant alongside its parent
+
+For a different approach to the same process, export a new pack with a
+distinct pack ID, a higher revision and its own folder. Keep the original
+process and blueprint IDs, inherited credits, human approvals and decision
+routes. For an invoice collection, use the full collection as the parent
+and submit both exported JSON files.
+
+Start from the exact published file in the base commit. A text editor or
+Git checkout can change line endings. If the parent check fails, download
+the raw file at that commit and export again. The check compares committed
+bytes. A new file in your pull request cannot serve as a trusted parent.
+Keep the original parent reference on later edits to an accepted variant.
+
 ## Optional local checks
 
 With the library and [Blueprint Composer](https://github.com/seangalliher/blueprint-composer)
@@ -51,7 +65,8 @@ checked out side by side, install the Composer app dependencies with Node 24.
 From the Composer app directory, run
 `npm run library:check -- ../../process-blueprints BASE_COMMIT`.
 Replace BASE_COMMIT with the full commit ID of the library version you
-started from. The command checks your local HEAD. Commit locally before
+started from. New variants require this baseline.
+The command checks your local HEAD. Commit locally before
 checking. It ignores unsaved edits.
 
 Keep both license files in the repository. Each design can have one
