@@ -4,6 +4,20 @@ Reusable process designs for Process Blueprint Composer. Start with a business
 problem, decide which steps need people, and review where a skill or agent
 can help. See [Licensing](#licensing) for reuse terms.
 
+## Summit Pumps reference company
+
+Summit Pumps is the fictional manufacturer used to connect this library,
+Blueprint Composer and the [interactive website](https://composerblueprints.com/?explore=CO-101#model).
+Follow [the invoice hold](https://composerblueprints.com/?explore=AG-104#model)
+to see how Receiving and Accounts Payable reconcile ten billed and eight recorded.
+The public example uses simulated data.
+
+The invoice collection below is available today. The
+[full company blueprint](https://github.com/seangalliher/blueprint-composer/issues/152)
+is planned under [AD-0109](https://github.com/seangalliher/blueprint-composer/blob/main/docs/architecture/decisions/AD-0109-summit-pumps.md).
+Its reviewed revisions will carry reusable designs and attribution.
+Company credentials, approvals, live observations and environment bindings stay local.
+
 ## Vendor invoice exceptions
 
 An invoice arrives for ten units. The receipt covers eight. What should the
